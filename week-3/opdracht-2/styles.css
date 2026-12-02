@@ -1,0 +1,142 @@
+
+body {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    height: 100vh;
+}
+
+body .left {
+    min-width: 250px;
+    flex-basis: 250px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+body .right {
+    flex-basis: 250px;
+    flex-grow: 9;
+    flex-shrink: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.left nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.left nav a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.group-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.group-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.login-button {
+    background-color: #383838;
+    color: white;
+}
+
+.apply-button {
+    border-color: #383838;
+}
+
+.products {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.right header {
+    background-image: url("../assets/placeholder-image.svg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+}
+
+.right h1 {
+    text-align: center;
+}
+
+.right h2 {
+    font-size: 12px;
+    text-align: center;
+}
+
+.right footer {
+    background-color: #383838;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.product-card {
+    flex-basis: 260px;
+    flex-grow: 0;
+    flex-shrink: 1;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-bottom img {
+    width: 20px;
+    height: auto;
+}
+
+.product-card p {
+    flex-grow: 1;
+}
+
+.product-card > img {
+    width: 100%;
+    height: auto;
+}
+
+.product-card button {
+    background-color: #383838;
+    color: white;
+}
